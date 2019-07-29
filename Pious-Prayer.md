@@ -1,0 +1,1 @@
+Pious Prayer is a prayer reminder for new recruits. Newcomers who have just joined the church need to develop the habit of regular prayer. Using the software at an early stage can help you. The built-in main prayer example feature makes it easy to organize your prayers at different times.
